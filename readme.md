@@ -107,12 +107,6 @@ http://localhost/ch-industries
 
 
 
-Support the Project
-
-This project was built for a real manufacturing business.
-If you found it useful or learned something from it:
-
-☕ Buy me a coffee to support future development.
 
 📜 License
 
